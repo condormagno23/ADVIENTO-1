@@ -4,7 +4,7 @@
 // videos:   ["video/dia1.mp4"]
 // enlaces:  [{ texto: "Nuestra canción", url: "https://..." }]
 const SORPRESAS = {
-  1: { mensaje: "", imagenes: ["img/foto01.jpg"], videos: [], enlaces: ["https://www.youtube.com/watch?v=1bDz2MZWKlM&list=RD1bDz2MZWKlM&start_radio=1"] },
+  1: { mensaje: "", imagenes: ["img/foto01.jpg"], videos: [], enlaces: [{texto: "Nuestra canción", url: "https://www.youtube.com/watch?v=1bDz2MZWKlM&list=RD1bDz2MZWKlM&start_radio=1"}] },
   2: { mensaje: "", imagenes: ["img/foto02.jpg"], videos: [], enlaces: [] },
   3: { mensaje: "", imagenes: ["img/foto03.jpg"], videos: [], enlaces: [] },
   4: { mensaje: "", imagenes: ["img/foto04.jpg"], videos: [], enlaces: [] },
