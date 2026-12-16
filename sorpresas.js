@@ -24,7 +24,7 @@ const SORPRESAS = {
   18: { mensaje: "TOTOROOOO 🌳", imagenes: ["img/foto18.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=5NPHIggobYc" }] },
   19: { mensaje: "Y te amo a ti, o como lo diría uno de tus grupos favoritos:", imagenes: ["img/foto19.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=5tc0gLSSU1M" }] },
   20: { mensaje: "¿POR QUÉ HACE TANTO CALOOOOOOOOR? ☀️", imagenes: ["img/foto20.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=TQRrc-u7Mwg" }] },
-  21: { mensaje: "", imagenes: ["img/foto21.jpg"], videos: [], enlaces: [] },
+  21: { mensaje: "El amor de mi vida eres tú", imagenes: ["img/foto21.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=zgwdQVHpAR0&list=RDzgwdQVHpAR0&start_radio=1" }] },
   22: { mensaje: "", imagenes: ["img/foto22.jpg"], videos: [], enlaces: [] },
   23: { mensaje: "", imagenes: ["img/foto23.jpg"], videos: [], enlaces: [] },
   24: { mensaje: "", imagenes: ["img/foto24.jpg"], videos: [], enlaces: [] },
