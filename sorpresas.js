@@ -25,8 +25,8 @@ const SORPRESAS = {
   19: { mensaje: "Y te amo a ti, o como lo diría uno de tus grupos favoritos:", imagenes: ["img/foto19.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=5tc0gLSSU1M" }] },
   20: { mensaje: "¿POR QUÉ HACE TANTO CALOOOOOOOOR? ☀️", imagenes: ["img/foto20.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=TQRrc-u7Mwg" }] },
   21: { mensaje: "El amor de mi vida eres tú", imagenes: ["img/foto21.jpg"], videos: [], enlaces: [{ texto: "🎵 Escuchar", url: "https://www.youtube.com/watch?v=zgwdQVHpAR0&list=RDzgwdQVHpAR0&start_radio=1" }] },
-  22: { mensaje: "", imagenes: ["img/foto22.jpg"], videos: [], enlaces: [] },
-  23: { mensaje: "", imagenes: ["img/foto23.jpg"], videos: [], enlaces: [] },
-  24: { mensaje: "", imagenes: ["img/foto24.jpg"], videos: [], enlaces: [] },
-  25: { mensaje: "", imagenes: [], videos: ["video/baile.mp4"], enlaces: [] },
+  22: { mensaje: "Recuerdo bien que te encanta Richard Clayderman", imagenes: ["img/foto22.jpg"], videos: [], enlaces: [texto:"A comme Amour", url:"https://www.youtube.com/watch?v=VG0OuabV2x4&list=RDVG0OuabV2x4&start_radio=1"] },
+  23: { mensaje: "Cholito", imagenes: ["img/foto23.jpg"], videos: [], enlaces: [texto:"Navidaaad", url:"https://www.youtube.com/watch?v=zbbW9JAeQnE&list=RDzbbW9JAeQnE&start_radio=1"] },
+  24: { mensaje: "Recuerdo cómo escuchaba esta canción cuando empezamos a salir mi amorsh ❤️", imagenes: ["img/foto24.jpg"], videos: [], enlaces: [texto:"Llenas de luz", url:"https://www.youtube.com/watch?v=sSYebY6bwHw&list=RDsSYebY6bwHw&start_radio=1"] },
+  25: { mensaje: "", imagenes: [], videos: ["video/baile.mp4"], enlaces: [texto:"´Usted me ha hechizado en cuerpo y alma.´",url:"https://www.youtube.com/watch?v=SjLiiEC7ozg&list=RDSjLiiEC7ozg&start_radio=1"] },
 };
