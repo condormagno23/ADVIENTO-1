@@ -28,5 +28,5 @@ const SORPRESAS = {
   22: { mensaje: "Recuerdo bien que te encanta Richard Clayderman", imagenes: ["img/foto22.jpg"], videos: [], enlaces: [texto:"A comme Amour", url:"https://www.youtube.com/watch?v=VG0OuabV2x4&list=RDVG0OuabV2x4&start_radio=1"] },
   23: { mensaje: "Cholito", imagenes: ["img/foto23.jpg"], videos: [], enlaces: [texto:"Navidaaad", url:"https://www.youtube.com/watch?v=zbbW9JAeQnE&list=RDzbbW9JAeQnE&start_radio=1"] },
   24: { mensaje: "Recuerdo cómo escuchaba esta canción cuando empezamos a salir mi amorsh ❤️", imagenes: ["img/foto24.jpg"], videos: [], enlaces: [texto:"Llenas de luz", url:"https://www.youtube.com/watch?v=sSYebY6bwHw&list=RDsSYebY6bwHw&start_radio=1"] },
-  25: { mensaje: "", imagenes: [], videos: ["video/baile.mp4"], enlaces: [texto:"´Usted me ha hechizado en cuerpo y alma.´",url:"https://www.youtube.com/watch?v=SjLiiEC7ozg&list=RDSjLiiEC7ozg&start_radio=1"] },
+  25: { mensaje: "´Usted me ha hechizado en cuerpo y alma.´", imagenes: [], videos: ["video/baile.mp4"], enlaces: [texto:"Te amo",url:"https://www.youtube.com/watch?v=SjLiiEC7ozg&list=RDSjLiiEC7ozg&start_radio=1"] },
 };
